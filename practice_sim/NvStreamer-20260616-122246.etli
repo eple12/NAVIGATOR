@@ -1,0 +1,43 @@
+286,MarkQosNameValue,GPU Detail,ANGLE Metal Renderer: Apple M4 Pro
+286,MarkQosNameValue,SurfaceBitDepth,8
+286,MarkQosNameValue,AdapterWidth,1280
+286,MarkQosNameValue,AllTransitSelectionValuesForwarded,
+286,MarkQosNameValue,IsCoProc,0
+286,MarkQosNameValue,DriverBranch,NVIDIA UNIX Open Kernel Module for x86_64  580.126.09  Release Build  (dvs-builder@U22-I3-AM02-24-3)  Wed Jan  7 22:51:36 UTC 2026
+286,MarkQosNameValue,AdapterRefreshRate,60.0
+286,MarkQosNameValue,Device,NVIDIA GeForce RTX 5080
+286,MarkQosNameValue,AdapterHeight,720
+286,MarkQosNameValue,TransitSelectionValueForwarded,0
+286,MarkQosNameValue,LtrEnabled,0
+286,MarkQosNameValue,EncoderInputSurfaceFormat,invalid_format
+286,MarkQosNameValue,AllTransitSelectionValuesApplied,
+286,MarkQosNameValue,TransitSelectionValueApplied,0
+286,MarkQosNameValue,DriverVersion,580.12
+286,MarkQosNameValue,DataChannelMode,DcSCTP
+286,MarkQos,StreamServerBackendMode is 2
+286,MarkQos,stream 0 nvtime::sessionStartTime[us] on server: 670230969077
+286,MarkQos,RL QOS disabled for stream: 0
+286,MarkQos,Max Fps is 60
+286,MarkQos,NvRtcClient Browser name: Chrome, Browser version: 0
+286,MarkGsBlobStats,0x1B0100000000000003000300
+782,MarkQosServerControlChannelStatsV0,10206730,0,785,1,52
+782,MarkQosServerControlChannelStatsV0,10206730,0,797,1,5
+782,MarkQosServerControlChannelStatsV0,10206730,0,798,1,1032
+782,MarkQosServerControlChannelStatsV0,10206730,0,800,1,12
+783,MarkQosNameValue,StreamProfileType,Gaming_LAN
+783,MarkQosNameValue,RivermaxEnabled,0
+783,MarkQosNameValue,L4S Enabled (Upstream),0
+783,MarkQosNameValue,L4S Enabled (Downstream),0
+783,MarkQosNameValue,L4S Enabled for Video (Downstream),0
+783,MarkQosNameValue,L4S Enabled for Audio (Downstream),0
+783,MarkQosNameValue,Streaming Mode,1920x1080p60
+783,MarkQosNameValue,DVS P4VirtualChangelist,35560324
+783,MarkQosNameValue,DVS Branch,gcomp/rel/gs_04_72
+783,MarkQosNameValue,Format,H264
+783,MarkQosNameValue,HostName,U16-I3-D16-4-2
+783,MarkQosNameValue,Windows Version,non-Windows
+783,MarkQosNameValue,VideoEncoderClassId,0xD0B7
+783,MarkQos,Number of delayed commands: 0
+783,MarkQos,StreamServerBackendMode is 2
+783,MarkQos,Audio drift stats - Ratio: 0.000000, Total Drift: 0 ms, Packet Count: 0
+783,MarkGsBlobStats,0x19010000000000000C0005F0BFF621F3501E85AA0500000080070000400400003C000000010000000000000002000000010000001200000012000000120000000000000000000000000000901302000100000001000000010000000D0000000000000000000000000000000000000000000000000000000000000000000000

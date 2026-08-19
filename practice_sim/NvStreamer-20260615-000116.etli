@@ -1,0 +1,41 @@
+1429,MarkQosNameValue,RivermaxEnabled,0
+1429,MarkQosNameValue,L4S Enabled (Downstream),0
+1429,MarkQosNameValue,DVS P4VirtualChangelist,35560324
+1429,MarkQosNameValue,Format,H264
+1429,MarkQosNameValue,HostName,U16-I3-D16-4-2
+1429,MarkQosNameValue,Windows Version,non-Windows
+1429,MarkQosNameValue,VideoEncoderClassId,0xD0B7
+1429,MarkQosNameValue,Streaming Mode,1920x1080p60
+1429,MarkQosNameValue,GPU Detail,ANGLE Metal Renderer: Apple M4 Pro
+1429,MarkQosNameValue,L4S Enabled (Upstream),0
+1429,MarkQosNameValue,SurfaceBitDepth,8
+1429,MarkQosNameValue,L4S Enabled for Video (Downstream),0
+1429,MarkQosNameValue,L4S Enabled for Audio (Downstream),0
+1429,MarkQosNameValue,AdapterWidth,1280
+1429,MarkQosNameValue,AllTransitSelectionValuesForwarded,
+1429,MarkQosNameValue,IsCoProc,0
+1429,MarkQosNameValue,DVS Branch,gcomp/rel/gs_04_72
+1429,MarkQosNameValue,DriverBranch,NVIDIA UNIX Open Kernel Module for x86_64  580.126.09  Release Build  (dvs-builder@U22-I3-AM02-24-3)  Wed Jan  7 22:51:36 UTC 2026
+1429,MarkQosNameValue,AdapterRefreshRate,60.0
+1429,MarkQosNameValue,Device,NVIDIA GeForce RTX 5080
+1429,MarkQosNameValue,AdapterHeight,720
+1429,MarkQosNameValue,TransitSelectionValueForwarded,0
+1429,MarkQosNameValue,LtrEnabled,0
+1429,MarkQosNameValue,EncoderInputSurfaceFormat,invalid_format
+1429,MarkQosNameValue,AllTransitSelectionValuesApplied,
+1429,MarkQosNameValue,StreamProfileType,Gaming_LAN
+1429,MarkQosNameValue,TransitSelectionValueApplied,0
+1429,MarkQosNameValue,DriverVersion,580.12
+1429,MarkQosNameValue,DataChannelMode,DcSCTP
+1429,MarkQos,StreamServerBackendMode is 2
+1429,MarkQos,stream 0 nvtime::sessionStartTime[us] on server: 539341183195
+1429,MarkQos,RL QOS disabled for stream: 0
+1429,MarkQos,Max Fps is 60
+1429,MarkQos,NvRtcClient Browser name: Chrome, Browser version: 0
+1429,MarkGsBlobStats,0x1B01000000000000000000000C0200000100000000000000000000000000000000000000000025010000010000000000000080000000000000002601000001000000009CDA010000000000000000000000000202000001000000000000000FFE1B0100000000000002000000
+2204,MarkQosServerControlChannelStatsV0,11210644,0,785,1,52
+2204,MarkQosServerControlChannelStatsV0,11210644,0,798,1,1032
+2204,MarkQosServerControlChannelStatsV0,11210644,0,800,2,24
+2205,MarkQos,Number of delayed commands: 0
+2205,MarkQos,Audio drift stats - Ratio: 0.000000, Total Drift: 0 ms, Packet Count: 0
+2205,MarkGsBlobStats,0x19010000000000000C0005F0BFF621F3501E85AA0500000080070000400400003C000000010000000000000002000000010000001200000012000000120000000000000000000000000000901302000100000001000000010000000D0000000000000000000000000000000000000000000000000000000000000000000000

@@ -1,0 +1,17 @@
+{
+    "version": "1.0",
+    "file_records": [
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/Go2/go2.usd",
+            "source_hash": "a5d5662f6331b70c8fa95c6e6fb6775913344a8b",
+            "target_url": "./go2.usd",
+            "target_hash": "5382a80e75e3d6f954883104276a58ab0288d6c9"
+        },
+        {
+            "source_url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/5.1/Isaac/Robots/Unitree/Go2/go2/configuration.usd",
+            "source_hash": "5a7ac6424f6b44162d7958bc8a27a25931bea480",
+            "target_url": "./go2/configuration.usd",
+            "target_hash": "fa97f4ead17df479e972912e11fc80bec8abb2c3"
+        }
+    ]
+}
